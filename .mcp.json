@@ -1,0 +1,8 @@
+{
+	"mcpServers": {
+		"retailticker": {
+			"type": "http",
+			"url": "https://api.retailticker.com/mcp"
+		}
+	}
+}

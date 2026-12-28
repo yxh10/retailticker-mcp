@@ -1,0 +1,14 @@
+{
+	"$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+	"name": "com.retailticker/prices",
+	"title": "RetailTicker",
+	"description": "Compare New Zealand grocery prices, explore weekly basket costs and check store coverage.",
+	"version": "0.6.0",
+	"websiteUrl": "https://retailticker.com/developers/agents",
+	"remotes": [
+		{
+			"type": "streamable-http",
+			"url": "https://api.retailticker.com/mcp"
+		}
+	]
+}
